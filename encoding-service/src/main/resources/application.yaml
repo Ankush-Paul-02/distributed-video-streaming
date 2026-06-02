@@ -1,0 +1,48 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: encoding-service
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+    consumer:
+      group-id: encoding-service-group
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+
+      properties:
+        spring:
+          json:
+            trusted:
+              packages: '*'
+            use:
+              type:
+                headers: false
+            value:
+              default-type: com.paul.encodingservice.event.VideoUploadedEvent
+
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+
+aws:
+  region: ap-south-1
+  s3:
+    access-key: ${AWS_S3_ACCESS_KEY}
+    secret-key: ${AWS_S3_SECRET_KEY}
+    bucket: video-service-bucket
+
+ffmpeg:
+  path: ffmpeg
+
+encoding:
+  base-path: /tmp/encoding

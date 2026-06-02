@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="HttpHistory">
+    <option name="httpHistories">
+      <map>
+        <entry key="0">
+          <value>
+            <ReqHistory>
+              <option name="body" value="{&#10;  &quot;title&quot;: &quot;Harry Potter and the Philosopher's Stone&quot;,&#10;  &quot;description&quot;: &quot;An orphaned boy discovers he is a wizard and begins his first year at Hogwarts School of Witchcraft and Wizardry, where he uncovers the truth about his past and faces a dark threat.&quot;,&#10;  &quot;genre&quot;: &quot;Fantasy, Adventure&quot;,&#10;  &quot;director&quot;: &quot;Chris Columbus&quot;,&#10;  &quot;cast&quot;: &quot;Daniel Radcliffe, Emma Watson, Rupert Grint, Richard Harris&quot;,&#10;  &quot;releaseYear&quot;: 2001,&#10;  &quot;rating&quot;: 7.7,&#10;  &quot;thumbnailUrl&quot;: &quot;https://unsplash.com/photos/a-harry-potter-logo-on-a-piece-of-paper-tS-jh0M6JoA&quot;,&#10;  &quot;durationInMinutes&quot;: 152&#10;}" />
+              <option name="contentType" value="application/json" />
+              <option name="fileNames">
+                <array />
+              </option>
+              <option name="headers">
+                <map>
+                  <entry key="Content-Type" value="application/json" />
+                </map>
+              </option>
+              <option name="host" value="http://127.0.0.1:8081" />
+              <option name="id" value="0" />
+              <option name="method" value="POST" />
+              <option name="params">
+                <map />
+              </option>
+              <option name="res" value="&lt;html&gt;&lt;body&gt;&lt;h1&gt;Whitelabel Error Page&lt;/h1&gt;&lt;p&gt;This application has no explicit mapping for /error, so you are seeing this as a fallback.&lt;/p&gt;&lt;div id='created'&gt;Mon Jun 01 16:09:13 IST 2026&lt;/div&gt;&lt;div&gt;There was an unexpected error (type=Internal Server Error, status=500).&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;" />
+              <option name="time" value="2026-06-01 16:09:13" />
+              <option name="uri" value="/api/v1/movies/create" />
+            </ReqHistory>
+          </value>
+        </entry>
+        <entry key="1">
+          <value>
+            <ReqHistory>
+              <option name="body" value="{&#10;  &quot;title&quot;: &quot;Harry Potter and the Philosopher's Stone&quot;,&#10;  &quot;description&quot;: &quot;An orphaned boy discovers he is a wizard and begins his first year at Hogwarts School of Witchcraft and Wizardry, where he uncovers the truth about his past and faces a dark threat.&quot;,&#10;  &quot;genre&quot;: &quot;Fantasy, Adventure&quot;,&#10;  &quot;director&quot;: &quot;Chris Columbus&quot;,&#10;  &quot;cast&quot;: &quot;Daniel Radcliffe, Emma Watson, Rupert Grint, Richard Harris&quot;,&#10;  &quot;releaseYear&quot;: 2001,&#10;  &quot;rating&quot;: 7.7,&#10;  &quot;thumbnailUrl&quot;: &quot;https://unsplash.com/photos/a-harry-potter-logo-on-a-piece-of-paper-tS-jh0M6JoA&quot;,&#10;  &quot;durationInMinutes&quot;: 152&#10;}" />
+              <option name="contentType" value="application/json" />
+              <option name="fileNames">
+                <array />
+              </option>
+              <option name="headers">
+                <map>
+                  <entry key="Content-Type" value="application/json" />
+                </map>
+              </option>
+              <option name="host" value="http://127.0.0.1:8081" />
+              <option name="id" value="1" />
+              <option name="method" value="POST" />
+              <option name="params">
+                <map />
+              </option>
+              <option name="res" value="&lt;html&gt;&lt;body&gt;&lt;h1&gt;Whitelabel Error Page&lt;/h1&gt;&lt;p&gt;This application has no explicit mapping for /error, so you are seeing this as a fallback.&lt;/p&gt;&lt;div id='created'&gt;Mon Jun 01 16:10:58 IST 2026&lt;/div&gt;&lt;div&gt;There was an unexpected error (type=Internal Server Error, status=500).&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;" />
+              <option name="time" value="2026-06-01 16:10:58" />
+              <option name="uri" value="/api/v1/movies/create" />
+            </ReqHistory>
+          </value>
+        </entry>
+        <entry key="2">
+          <value>
+            <ReqHistory>
+              <option name="body" value="{&#10;  &quot;title&quot;: &quot;Harry Potter and the Philosopher's Stone&quot;,&#10;  &quot;description&quot;: &quot;An orphaned boy discovers he is a wizard and begins his first year at Hogwarts School of Witchcraft and Wizardry, where he uncovers the truth about his past and faces a dark threat.&quot;,&#10;  &quot;genre&quot;: &quot;Fantasy&quot;,&#10;  &quot;director&quot;: &quot;Chris Columbus&quot;,&#10;  &quot;cast&quot;: &quot;Daniel Radcliffe, Emma Watson, Rupert Grint, Richard Harris&quot;,&#10;  &quot;releaseYear&quot;: 2001,&#10;  &quot;rating&quot;: 7.7,&#10;  &quot;thumbnailUrl&quot;: &quot;https://unsplash.com/photos/a-harry-potter-logo-on-a-piece-of-paper-tS-jh0M6JoA&quot;,&#10;  &quot;durationInMinutes&quot;: 152&#10;}" />
+              <option name="contentType" value="application/json" />
+              <option name="fileNames">
+                <array />
+              </option>
+              <option name="headers">
+                <map>
+                  <entry key="Content-Type" value="application/json" />
+                </map>
+              </option>
+              <option name="host" value="http://127.0.0.1:8081" />
+              <option name="id" value="2" />
+              <option name="method" value="POST" />
+              <option name="params">
+                <map />
+              </option>
+              <option name="res" value="&lt;html&gt;&lt;body&gt;&lt;h1&gt;Whitelabel Error Page&lt;/h1&gt;&lt;p&gt;This application has no explicit mapping for /error, so you are seeing this as a fallback.&lt;/p&gt;&lt;div id='created'&gt;Mon Jun 01 16:11:27 IST 2026&lt;/div&gt;&lt;div&gt;There was an unexpected error (type=Internal Server Error, status=500).&lt;/div&gt;&lt;/body&gt;&lt;/html&gt;" />
+              <option name="time" value="2026-06-01 16:11:27" />
+              <option name="uri" value="/api/v1/movies/create" />
+            </ReqHistory>
+          </value>
+        </entry>
+        <entry key="3">
+          <value>
+            <ReqHistory>
+              <option name="body" value="{&#10;  &quot;title&quot;: &quot;Harry Potter and the Philosopher's Stone&quot;,&#10;  &quot;description&quot;: &quot;An orphaned boy discovers he is a wizard and begins his first year at Hogwarts School of Witchcraft and Wizardry, where he uncovers the truth about his past and faces a dark threat.&quot;,&#10;  &quot;genre&quot;: &quot;FANTASY&quot;,&#10;  &quot;director&quot;: &quot;Chris Columbus&quot;,&#10;  &quot;cast&quot;: &quot;Daniel Radcliffe, Emma Watson, Rupert Grint, Richard Harris&quot;,&#10;  &quot;releaseYear&quot;: 2001,&#10;  &quot;rating&quot;: 7.7,&#10;  &quot;thumbnailUrl&quot;: &quot;https://unsplash.com/photos/a-harry-potter-logo-on-a-piece-of-paper-tS-jh0M6JoA&quot;,&#10;  &quot;durationInMinutes&quot;: 152&#10;}" />
+              <option name="contentType" value="application/json" />
+              <option name="fileNames">
+                <array />
+              </option>
+              <option name="headers">
+                <map>
+                  <entry key="Content-Type" value="application/json" />
+                </map>
+              </option>
+              <option name="host" value="http://127.0.0.1:8081" />
+              <option name="id" value="3" />
+              <option name="method" value="POST" />
+              <option name="params">
+                <map />
+              </option>
+              <option name="res" value="{&quot;id&quot;:&quot;86526eb8-e2f4-476f-afb7-10a11f6b762b&quot;,&quot;title&quot;:&quot;Harry Potter and the Philosopher's Stone&quot;,&quot;description&quot;:&quot;An orphaned boy discovers he is a wizard and begins his first year at Hogwarts School of Witchcraft and Wizardry, where he uncovers the truth about his past and faces a dark threat.&quot;,&quot;genre&quot;:&quot;FANTASY&quot;,&quot;director&quot;:&quot;Chris Columbus&quot;,&quot;cast&quot;:&quot;Daniel Radcliffe, Emma Watson, Rupert Grint, Richard Harris&quot;,&quot;releaseYear&quot;:2001,&quot;rating&quot;:7.7,&quot;thumbnailUrl&quot;:&quot;https://unsplash.com/photos/a-harry-potter-logo-on-a-piece-of-paper-tS-jh0M6JoA&quot;,&quot;durationInMinutes&quot;:152.0,&quot;videoKey&quot;:null,&quot;hlsUrl&quot;:null,&quot;videoStatus&quot;:&quot;PENDING&quot;,&quot;createdAt&quot;:&quot;2026-06-01T10:41:53.311603Z&quot;}" />
+              <option name="time" value="2026-06-01 16:11:53" />
+              <option name="uri" value="/api/v1/movies/create" />
+            </ReqHistory>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
